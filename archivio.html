@@ -4,11 +4,39 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ARCHIVIO // RISCHIO BASSO</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{background:#050504;color:#e7e0d4;font-family:"Courier New",monospace}a{color:inherit;text-decoration:none}.top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;border-bottom:1px solid rgba(231,224,212,.16);background:rgba(0,0,0,.76);backdrop-filter:blur(10px);text-transform:uppercase;letter-spacing:2px}.top nav{display:flex;gap:22px;color:#9b9183}.wrap{padding:70px 5vw}.head{display:grid;grid-template-columns:1fr minmax(260px,520px);gap:38px;align-items:end;margin-bottom:44px}h1{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(62px,10vw,132px);line-height:.82;letter-spacing:-4px;text-transform:uppercase}.head p{color:#a79d90;line-height:1.7}.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}.filters button{background:#080706;border:1px solid rgba(231,224,212,.16);color:#cfc5b8;padding:12px 16px;font-family:inherit;text-transform:uppercase;letter-spacing:1.5px;cursor:pointer}.filters button.active,.filters button:hover{border-color:#c77722;color:#f0e6d8;background:rgba(199,119,34,.13)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.item{display:block;min-height:360px;border:1px solid rgba(231,224,212,.16);background:rgba(16,13,10,.7);overflow:hidden;transition:.25s}.item:hover{transform:translateY(-5px);border-color:rgba(199,119,34,.55)}.thumb{height:190px;background-size:cover;background-position:center;filter:contrast(1.05) saturate(.82);position:relative;overflow:hidden}.thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(0,0,0,.15),rgba(0,0,0,.72));pointer-events:none}.item:nth-child(1) .thumb{background-image:url('nessuna-identificazione.jpeg')}.item:nth-child(2) .thumb{background-image:url('influencer.jpeg')}.item:nth-child(3) .thumb{background-image:url('iris.png')}.item:nth-child(4) .thumb{background-image:url('trasmissione.png')}.item:nth-child(5) .thumb{background-image:url('rumore.png')}.item:nth-child(6) .thumb{background-image:url('nodo%20attivo.png')}.body{padding:22px}.code{color:#c77722;letter-spacing:2px;font-size:13px}.body h2{text-transform:uppercase;font-size:26px;line-height:1;margin:14px 0}.body p{color:#a79d90;line-height:1.55}.meta{margin-top:22px;display:flex;justify-content:space-between;color:#81776b;font-size:12px;text-transform:uppercase}.hidden{display:none}footer{padding:36px 5vw;border-top:1px solid rgba(231,224,212,.16);color:#81776b;text-transform:uppercase;letter-spacing:1.5px}@media(max-width:900px){.head{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.top nav{display:none}}</style>
+*{box-sizing:border-box;margin:0;padding:0}body{background:#050504;color:#e7e0d4;font-family:"Courier New",monospace}a{color:inherit;text-decoration:none}.top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;border-bottom:1px solid rgba(231,224,212,.16);background:rgba(0,0,0,.76);backdrop-filter:blur(10px);text-transform:uppercase;letter-spacing:2px}.top nav{display:flex;gap:22px;color:#9b9183}.wrap{padding:70px 5vw}.head{display:grid;grid-template-columns:1fr minmax(260px,520px);gap:38px;align-items:end;margin-bottom:44px}h1{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(62px,10vw,132px);line-height:.82;letter-spacing:-4px;text-transform:uppercase}.head p{color:#a79d90;line-height:1.7}.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}.filters button{background:#080706;border:1px solid rgba(231,224,212,.16);color:#cfc5b8;padding:12px 16px;font-family:inherit;text-transform:uppercase;letter-spacing:1.5px;cursor:pointer}.filters button.active,.filters button:hover{border-color:#c77722;color:#f0e6d8;background:rgba(199,119,34,.13)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.item{display:block;min-height:360px;border:1px solid rgba(231,224,212,.16);background:rgba(16,13,10,.7);overflow:hidden;transition:.25s}.item:hover{transform:translateY(-5px);border-color:rgba(199,119,34,.55)}.thumb{height:190px;background-size:cover;background-position:center;filter:contrast(1.05) saturate(.82);position:relative;overflow:hidden}.thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(0,0,0,.15),rgba(0,0,0,.72));pointer-events:none}.item:nth-child(1) .thumb{background-image:url('nessuna-identificazione.jpeg')}.item:nth-child(2) .thumb{background-image:url('influencer.jpeg')}.item:nth-child(3) .thumb{background-image:url('iris.png')}.item:nth-child(4) .thumb{background-image:url('trasmissione.png')}.item:nth-child(5) .thumb{background-image:url('rumore.png')}.item:nth-child(6) .thumb{background-image:url('nodo%20attivo.png')}.body{padding:22px}.code{color:#c77722;letter-spacing:2px;font-size:13px}.body h2{text-transform:uppercase;font-size:26px;line-height:1;margin:14px 0}.body p{color:#a79d90;line-height:1.55}.meta{margin-top:22px;display:flex;justify-content:space-between;color:#81776b;font-size:12px;text-transform:uppercase}.hidden{display:none}footer{padding:36px 5vw;border-top:1px solid rgba(231,224,212,.16);color:#81776b;text-transform:uppercase;letter-spacing:1.5px}@media(max-width:900px){.head{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.top nav{display:none}}
+/* Registro reel: mantiene palette e ritmo dell'archivio. */
+.reel-jump,.reel-months a,.reel-links a{border:1px solid rgba(231,224,212,.23);color:#e7e0d4}
+.reel-jump{display:inline-flex;gap:14px;align-items:center;margin:14px 0 0;padding:11px 15px;font-size:12px;letter-spacing:1px}
+.reel-jump span{color:#e19956}
+.reel-register{--reel-amber:#e19956;margin-top:64px;padding-top:29px;border-top:1px solid rgba(231,224,212,.20);scroll-margin-top:94px}
+.reel-register h2{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(34px,6.6vw,72px);line-height:.98;letter-spacing:.01em;text-transform:uppercase;margin:8px 0 12px}
+.reel-kicker,.reel-months,.reel-meta{font-size:.77rem;letter-spacing:.10em;text-transform:uppercase}
+.reel-kicker,.reel-code{color:var(--reel-amber)}
+.reel-description{max-width:70ch;color:#b9aea0;line-height:1.55}
+.reel-months{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0 22px}
+.reel-months a{padding:9px 12px;font-size:.74rem;line-height:1.25}
+.reel-months a small{margin-left:7px;color:var(--reel-amber);font-size:inherit}
+.reel-group{scroll-margin-top:94px;margin-top:36px}
+.reel-group h3{font-size:.89rem;letter-spacing:.10em;text-transform:uppercase;color:#b9aea0;margin:0 0 11px}
+.reel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.reel-card{background:#100d0a;border:1px solid rgba(231,224,212,.16);min-width:0;padding:16px 18px;display:flex;flex-direction:column;align-items:flex-start;scroll-margin-top:110px}
+.reel-featured{grid-column:1/-1;border-left:3px solid #c77722;background:linear-gradient(112deg,#1b130c,#100d0a 70%);padding:19px 22px}
+.reel-meta{display:flex;gap:7px 14px;flex-wrap:wrap;color:#b9aea0;font-size:.7rem;line-height:1.4}
+.reel-card h4{font-size:clamp(1rem,2.4vw,1.3rem);text-transform:uppercase;line-height:1.15;margin:7px 0 9px;overflow-wrap:anywhere}
+.reel-featured h4{font-size:clamp(1.13rem,4vw,1.8rem)}
+.reel-card p{color:#c3b9ab;font-size:.9rem;line-height:1.5;margin:0 0 10px;overflow-wrap:anywhere}
+.reel-card .reel-audio{font-size:.74rem;color:#afa396;margin:0 0 12px}
+.reel-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.reel-links a{font-size:.66rem;letter-spacing:.05em;padding:8px 10px;text-transform:uppercase;line-height:1.25}
+.reel-jump:hover,.reel-links a:hover,.reel-months a:hover{border-color:#e19956;background:#25180b}
+.reel-register a:focus-visible,.reel-jump:focus-visible{outline:2px solid #e19956;outline-offset:3px}
+@media(max-width:640px){.reel-register{margin-top:42px;padding-top:24px}.reel-grid{grid-template-columns:1fr}.reel-card{padding:13px 15px}.reel-links a{min-height:37px;display:inline-flex;align-items:center}.reel-jump{max-width:100%;margin-top:13px}}
+</style>
 </head>
 <body>
 <header class="top"><a href="index.html">RISCHIO BASSO</a><nav><a href="index.html">home</a><a href="dossier.html">dossier</a><a href="mappa.html">mappa</a><a href="iris.html">iris</a></nav></header>
-<main class="wrap"><section class="head"><h1>Archivio</h1><p>Registro dei materiali acquisiti. Le tracce non vengono ordinate per importanza, ma per persistenza: ciò che resta visibile, ciò che ritorna, ciò che non si lascia chiudere.</p></section>
+<main class="wrap"><section class="head"><h1>Archivio</h1><div><p>Registro dei materiali acquisiti. Le tracce non vengono ordinate per importanza, ma per persistenza: ciò che resta visibile, ciò che ritorna, ciò che non si lascia chiudere.</p><a href="#registro-reel" class="reel-jump">Registro reel <span>[33]</span></a></div></section>
 <div class="filters"><button class="active" onclick="filterItems('all',this)">tutto</button><button onclick="filterItems('video',this)">video</button><button onclick="filterItems('immagine',this)">immagini</button><button onclick="filterItems('testo',this)">testi</button><button onclick="filterItems('audio',this)">audio</button><button onclick="filterItems('mappa',this)">mappa</button></div>
 <section class="grid">
 <a class="item" data-type="video" href="nessuna-identificazione.html"><div class="thumb"></div><div class="body"><span class="code">RB-025-NID</span><h2>Nessuna identificazione</h2><p>Soggetto non confermato. Traccia aperta, volto non coincidente.</p><div class="meta"><span>video</span><span>basso</span></div></div></a>
@@ -17,6 +45,349 @@
 <a class="item" data-type="audio" href="index.html#trasmissione"><div class="thumb"></div><div class="body"><span class="code">RB-AUD-01</span><h2>Trasmissione</h2><p>Rumore di fondo. Nessun mittente verificabile, nessuna risposta garantita.</p><div class="meta"><span>audio</span><span>aperto</span></div></div></a>
 <a class="item" data-type="testo" href="rumore.html"><div class="thumb"></div><div class="body"><span class="code">RB-023-RUM</span><h2>Rumore</h2><p>Interferenza visiva a bassa intensità. Segnale registrato e lasciato in sospeso.</p><div class="meta"><span>testo</span><span>disturbo</span></div></div></a>
 <a class="item" data-type="mappa" href="mappa.html"><div class="thumb"></div><div class="body"><span class="code">RB-003-NOD</span><h2>Nodo attivo</h2><p>Area urbana con ricorrenze visive e segnali intermittenti.</p><div class="meta"><span>mappa</span><span>bari</span></div></div></a>
-</section></main><footer>Archivio non indicizzato // identificazione non richiesta</footer>
+</section>
+
+<section class="reel-register" id="registro-reel" aria-labelledby="titolo-reel">
+<p class="reel-kicker">Archivio visivo / Registro pubblico</p>
+<h2 id="titolo-reel">Registro reel</h2>
+<p class="reel-description">33 schede dal canale <a href="https://www.instagram.com/rischio_basso/" rel="noopener noreferrer" target="_blank"><u>@rischio_basso</u></a>. Le date indicano la pubblicazione, non l’evento raccontato. Le note seguono il racconto dell’archivio; i video e l’audio restano alla fonte.</p>
+<nav class="reel-months" aria-label="Mesi del registro">
+<a href="#reel-2026-12">Dicembre<small>01</small></a>
+<a href="#reel-2026-09">Settembre<small>04</small></a>
+<a href="#reel-2026-06">Giugno<small>12</small></a>
+<a href="#reel-2026-05">Maggio<small>16</small></a>
+</nav>
+<section class="reel-group" id="reel-2026-12" aria-labelledby="titolo-2026-12">
+<h3 id="titolo-2026-12">Dicembre 2026</h3>
+<div class="reel-grid">
+<article class="reel-card reel-featured" id="reel-DgsOzC9IEE5">
+<div class="reel-meta"><time datetime="2026-12-08">08.12.2026</time><span class="reel-code">RB26</span></div>
+<h4>News Coming Soon</h4>
+<p>Iris Adira annuncia il ritorno a Bari. Nel reel l’annuncio è in inglese; la data del ritorno non è indicata.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DgsOzC9IEE5/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: News Coming Soon">Reel originale ↗</a>
+<a href="iris.html">Dossier Iris</a>
+</div>
+</article>
+</div>
+</section>
+<section class="reel-group" id="reel-2026-09" aria-labelledby="titolo-2026-09">
+<h3 id="titolo-2026-09">Settembre 2026</h3>
+<div class="reel-grid">
+<article class="reel-card" id="reel-Ddrt3MmOmGo">
+<div class="reel-meta"><time datetime="2026-09-24">24.09.2026</time><span class="reel-code">RB-080</span></div>
+<h4>Una frase sull’arte</h4>
+<p>Il reel riprende una frase sulla possibilità di capire l’arte. La didascalia richiama Andy Warhol; non indica la fonte della citazione.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/Ddrt3MmOmGo/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Una frase sull’arte">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DdmW1_kO4IP">
+<div class="reel-meta"><time datetime="2026-09-22">22.09.2026</time></div>
+<h4>Ragno / La griglia</h4>
+<p>La didascalia annuncia Bari quasi pronta e descrive la città chiusa nella griglia di un ragno.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DdmW1_kO4IP/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Ragno / La griglia">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DdcRGHPuIZT">
+<div class="reel-meta"><time datetime="2026-09-18">18.09.2026</time></div>
+<h4>Out of Fuel / Full of NRG</h4>
+<p>Il testo contrappone il carburante esaurito a un pieno di energia. I riferimenti nella didascalia sono il cane a sei zampe e il greenwashing.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DdcRGHPuIZT/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Out of Fuel / Full of NRG">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DdbR5QoucAN">
+<div class="reel-meta"><time datetime="2026-09-18">18.09.2026</time></div>
+<h4>Furgone in transito</h4>
+<p>Compare un furgone bianco segnato dall’uso. La didascalia rimanda al paste-up a Bari, senza aggiungere un titolo o un luogo preciso.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DdbR5QoucAN/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Furgone in transito">Reel originale ↗</a>
+</div>
+</article>
+</div>
+</section>
+<section class="reel-group" id="reel-2026-06" aria-labelledby="titolo-2026-06">
+<h3 id="titolo-2026-06">Giugno 2026</h3>
+<div class="reel-grid">
+<article class="reel-card" id="reel-DZ7o8cANsYc">
+<div class="reel-meta"><time datetime="2026-06-23">23.06.2026</time></div>
+<h4>Rischio Basso #1 / Trailer ufficiale</h4>
+<p>Il trailer presenta Rischio Basso #1: un fulmine innesca il montaggio a tema urbano. La didascalia gioca con il nome «Bali Vecchia».</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZ7o8cANsYc/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Rischio Basso #1 / Trailer ufficiale">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZnYNIgu-8-">
+<div class="reel-meta"><time datetime="2026-06-15">15.06.2026</time></div>
+<h4>Visual Archive / In Motion</h4>
+<p>Il montaggio è presentato come un’interruzione del paesaggio urbano e rimanda a Rumore Visivo. Nella didascalia è menzionato @claudiano.jpeg.</p>
+<p class="reel-audio">Audio sul reel: Oasis · Whatever</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZnYNIgu-8-/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Visual Archive / In Motion">Reel originale ↗</a>
+<a href="rumore.html">Scheda Rumore</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZaVtThN6El">
+<div class="reel-meta"><time datetime="2026-06-10">10.06.2026</time><span class="reel-code">08</span></div>
+<h4>Archivio visivo / Log operativo</h4>
+<p>La nota parla di un’immagine acquisita e ribalta osservatore e osservato. Nella didascalia è menzionato @claudiano.jpeg.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZaVtThN6El/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Archivio visivo / Log operativo">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZXWXmztc1Z">
+<div class="reel-meta"><time datetime="2026-06-09">09.06.2026</time><span class="reel-code">RB-s01</span></div>
+<h4>Invasion / Ready Player 1</h4>
+<p>Il linguaggio dei videogiochi introduce il paste-up come intervento urbano a Bari.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZXWXmztc1Z/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Invasion / Ready Player 1">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZU0-60t7o4">
+<div class="reel-meta"><time datetime="2026-06-08">08.06.2026</time></div>
+<h4>The Time Is Now</h4>
+<p>Un annuncio breve. La didascalia rimanda agli interventi di paste-up a Bari.</p>
+<p class="reel-audio">Audio sul reel: Eminem · Lose Yourself</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZU0-60t7o4/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: The Time Is Now">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZSKiqnuw4h">
+<div class="reel-meta"><time datetime="2026-06-07">07.06.2026</time><span class="reel-code">RB-CONTROL ROOM</span></div>
+<h4>Control Room</h4>
+<p>La didascalia registra la scelta dei componenti, un’interruzione e la ripresa del segnale. Compare un riferimento a Jeeg.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZSKiqnuw4h/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Control Room">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZPr4lBNOr0">
+<div class="reel-meta"><time datetime="2026-06-06">06.06.2026</time><span class="reel-code">07</span></div>
+<h4>Archivio visivo / Log diurno</h4>
+<p>Il lungomare entra nel registro alla luce del giorno. La didascalia presenta Rumore come una frequenza ancora attiva.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZPr4lBNOr0/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Archivio visivo / Log diurno">Reel originale ↗</a>
+<a href="rumore.html">Scheda Rumore</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZNEvCitcMH">
+<div class="reel-meta"><time datetime="2026-06-05">05.06.2026</time></div>
+<h4>Manualetto / Rianimare il cemento</h4>
+<p>Tre gesti nel manualetto: prendere il foglio con la parola RUMORE, affiggerlo e andarsene. L’identità di chi lo ha fatto rimane un gioco con Iris.</p>
+<p class="reel-audio">Audio sul reel: OMC · How Bizarre</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZNEvCitcMH/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Manualetto / Rianimare il cemento">Reel originale ↗</a>
+<a href="rumore.html">Scheda Rumore</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZKa1UQue1S">
+<div class="reel-meta"><time datetime="2026-06-05">05.06.2026</time><span class="reel-code">RB_0347</span></div>
+<h4>Stay Tuned</h4>
+<p>Iris compare in primo piano e si porta la mano ai capelli. La didascalia si limita al codice e a «Stay Tuned».</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZKa1UQue1S/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Stay Tuned">Reel originale ↗</a>
+<a href="iris.html">Dossier Iris</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZH7k54tpNI">
+<div class="reel-meta"><time datetime="2026-06-04">04.06.2026</time><span class="reel-code">RB-060226-C</span></div>
+<h4>Archivio interno / Invisibili</h4>
+<p>La nota distingue chi si nasconde da chi rimane invisibile perché non viene guardato.</p>
+<p class="reel-audio">Audio sul reel: The Rolling Stones · Paint It, Black</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZH7k54tpNI/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Archivio interno / Invisibili">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZFUlKwN7ru">
+<div class="reel-meta"><time datetime="2026-06-02">02.06.2026</time></div>
+<h4>Material Delivered</h4>
+<p>Il nome di Iris accompagna un avviso di consegna completata. Il testo non specifica il contenuto o chi l’abbia ricevuto.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZFUlKwN7ru/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Material Delivered">Reel originale ↗</a>
+<a href="iris.html">Dossier Iris</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DZCxkmlN_ZV">
+<div class="reel-meta"><time datetime="2026-06-01">01.06.2026</time></div>
+<h4>Soggetto 3</h4>
+<p>La nota dell’archivio menziona un intervento rapido, colla e pennello. Non fornisce un nome.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZCxkmlN_ZV/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Soggetto 3">Reel originale ↗</a>
+</div>
+</article>
+</div>
+</section>
+<section class="reel-group" id="reel-2026-05" aria-labelledby="titolo-2026-05">
+<h3 id="titolo-2026-05">Maggio 2026</h3>
+<div class="reel-grid">
+<article class="reel-card" id="reel-DZAkB7Cor7U">
+<div class="reel-meta"><time datetime="2026-05-31">31.05.2026</time><span class="reel-code">STUDIO 004</span></div>
+<h4>Studio 004 / La lavagna</h4>
+<p>Cinque domande restano aperte. Dalla lavagna emerge soltanto il nome di Iris Adira.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DZAkB7Cor7U/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Studio 004 / La lavagna">Reel originale ↗</a>
+<a href="iris.html">Dossier Iris</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DY9pm2Gt1Og">
+<div class="reel-meta"><time datetime="2026-05-30">30.05.2026</time><span class="reel-code">041</span></div>
+<h4>Trasmissione 041</h4>
+<p>La nota gioca sulla distanza fra guardare l’obiettivo e mantenere il contatto visivo. Poi la registrazione si interrompe.</p>
+<p class="reel-audio">Audio sul reel: INXS · Beautiful Girl</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DY9pm2Gt1Og/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Trasmissione 041">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DY7D-XYtRsG">
+<div class="reel-meta"><time datetime="2026-05-29">29.05.2026</time></div>
+<h4>Anomalia già osservata</h4>
+<p>La didascalia segnala una somiglianza con un’anomalia precedente, senza identificare il soggetto.</p>
+<p class="reel-audio">Audio sul reel: The Cure · Inbetween Days</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DY7D-XYtRsG/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Anomalia già osservata">Reel originale ↗</a>
+<a href="nessuna-identificazione.html">Dossier correlato</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYwv9T8tZIo">
+<div class="reel-meta"><time datetime="2026-05-29">29.05.2026</time><span class="reel-code">LIVE_03</span></div>
+<h4>Live 03 / Recuperata</h4>
+<p>La nota parla di un segnale debole, di un supporto attivo e di un soggetto non identificato. Si chiude con la fine della trasmissione.</p>
+<p class="reel-audio">Audio sul reel: David Bowie · Heroes / Helden</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYwv9T8tZIo/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Live 03 / Recuperata">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DY15cWDtXEq">
+<div class="reel-meta"><time datetime="2026-05-29">29.05.2026</time><span class="reel-code">RB_014</span></div>
+<h4>Supporto ferroviario</h4>
+<p>Il registro descrive un intervento su supporto ferroviario e un soggetto in movimento. Il file si chiude senza identificazione.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DY15cWDtXEq/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Supporto ferroviario">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DY4drh9NjIC">
+<div class="reel-meta"><time datetime="2026-05-29">29.05.2026</time><span class="reel-code">FILE 04</span></div>
+<h4>Contatto / File 04</h4>
+<p>Un breve contatto con un soggetto non identificato: felpa nera e cappuccio alzato nella nota pubblicata.</p>
+<p class="reel-audio">Audio sul reel: Metallica · Nothing Else Matters (No Orchestra Mix)</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DY4drh9NjIC/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Contatto / File 04">Reel originale ↗</a>
+<a href="nessuna-identificazione.html">Dossier correlato</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYzWN4YtRvV">
+<div class="reel-meta"><time datetime="2026-05-26">26.05.2026</time><span class="reel-code">RB-03</span></div>
+<h4>Interferenza registrata</h4>
+<p>La nota indica un supporto VHS multiplo, il volto su nove canali e il nome di Iris Adira. L’origine resta sconosciuta nel racconto.</p>
+<p class="reel-audio">Audio sul reel: Boards of Canada · Kaini Industries</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYzWN4YtRvV/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Interferenza registrata">Reel originale ↗</a>
+<a href="iris.html">Dossier Iris</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYrpu6sNgl-">
+<div class="reel-meta"><time datetime="2026-05-23">23.05.2026</time><span class="reel-code">RB_03</span></div>
+<h4>Registrazione casuale / Commissario</h4>
+<p>La luce è ancora accesa e qualcuno sta lavorando. Il testo termina senza identificare chi sia.</p>
+<p class="reel-audio">Audio sul reel: Fred Bongusto · Balliamo</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYrpu6sNgl-/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Registrazione casuale / Commissario">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYo6RsANeLb">
+<div class="reel-meta"><time datetime="2026-05-22">22.05.2026</time><span class="reel-code">RB-004</span></div>
+<h4>Intercettazione visiva</h4>
+<p>La nota descrive una figura in felpa rossa con cappuccio. L’ultimo fotogramma non permette di identificarla nel racconto.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYo6RsANeLb/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Intercettazione visiva">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYmeFoxN0rg">
+<div class="reel-meta"><time datetime="2026-05-21">21.05.2026</time><span class="reel-code">005</span></div>
+<h4>Archivio interno / Preparazione</h4>
+<p>Materiali in preparazione e percorso in verifica. La destinazione non è indicata e l’intervento non è ancora attivo.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYmeFoxN0rg/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Archivio interno / Preparazione">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYj3BxSNCr6">
+<div class="reel-meta"><time datetime="2026-05-20">20.05.2026</time></div>
+<h4>Lungomare / Runner</h4>
+<p>La nota indica una ripresa con iPhone durante una corsa sul lungomare di Bari, il 19 maggio. Segnala sirene in sottofondo.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYj3BxSNCr6/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Lungomare / Runner">Reel originale ↗</a>
+<a href="runner.html">Scheda Runner</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYeu2DgNrvp">
+<div class="reel-meta"><time datetime="2026-05-18">18.05.2026</time></div>
+<h4>If You Know Who It Is</h4>
+<p>La didascalia porta la data del 1º aprile 2026, distinta da quella di pubblicazione, e classifica il rischio come basso.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYeu2DgNrvp/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: If You Know Who It Is">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYXb_7ftLeP">
+<div class="reel-meta"><time datetime="2026-05-15">15.05.2026</time></div>
+<h4>Il primo segnale di Iris</h4>
+<p>Iris si presenta in inglese e dice che il segnale è già in circolazione. È il reel di presentazione nel registro di maggio.</p>
+<p class="reel-audio">Audio sul reel: Audio originale</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYXb_7ftLeP/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Il primo segnale di Iris">Reel originale ↗</a>
+<a href="iris.html">Dossier Iris</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYU2v2Wtmrj">
+<div class="reel-meta"><time datetime="2026-05-14">14.05.2026</time></div>
+<h4>Soggetto 1 / Avvistamento</h4>
+<p>Il registro ambienta l’avvistamento a Bari. La nota associa alla scena Suburbia, la musica che dice di aver sentito da un appartamento vicino.</p>
+<p class="reel-audio">Audio sul reel: Pet Shop Boys · Suburbia</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYU2v2Wtmrj/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Soggetto 1 / Avvistamento">Reel originale ↗</a>
+<a href="soggetto1.html">Dossier Soggetto 1</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYJ07mquRT0">
+<div class="reel-meta"><time datetime="2026-05-10">10.05.2026</time></div>
+<h4>Effetti collaterali</h4>
+<p>Il testo usa il tono di un foglietto illustrativo. L’effetto annunciato è una maggiore attenzione a ciò che ci circonda.</p>
+<p class="reel-audio">Audio sul reel: Blur · Girls &amp; Boys</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYJ07mquRT0/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Effetti collaterali">Reel originale ↗</a>
+</div>
+</article>
+<article class="reel-card" id="reel-DYHP5MJunCX">
+<div class="reel-meta"><time datetime="2026-05-09">09.05.2026</time></div>
+<h4>Working Hard</h4>
+<p>Un breve annuncio in inglese indica che il progetto è al lavoro e che seguiranno altre uscite.</p>
+<p class="reel-audio">Audio sul reel: Lucio Dalla e Francesco De Gregori · Cosa sarà</p>
+<div class="reel-links">
+<a href="https://www.instagram.com/rischio_basso/reel/DYHP5MJunCX/" rel="noopener noreferrer" target="_blank" aria-label="Guarda su Instagram: Working Hard">Reel originale ↗</a>
+</div>
+</article>
+</div>
+</section>
+</section>
+</main><footer>Archivio non indicizzato // identificazione non richiesta</footer>
 <script>function filterItems(type,btn){document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.item').forEach(i=>{i.classList.toggle('hidden',type!=='all'&&i.dataset.type!==type)})}</script>
 </body></html>
