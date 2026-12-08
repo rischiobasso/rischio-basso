@@ -25,6 +25,13 @@ section.content{padding:92px 5vw;background:#060605;border-top:1px solid rgba(25
 .registro-etichetta{color:#d18b4e;letter-spacing:.13em;text-transform:uppercase;font-size:12px;margin:12px 0}
 #segnalazioni .timeline a:hover{color:#e19956;text-decoration:underline}
 .registro-completo{margin:21px 0 34px;max-width:330px;font-size:13px}
+/* Su desktop separa le azioni dai pannelli, così nessuno copre i pulsanti. */
+@media(min-width:1101px){
+.hero{grid-template-rows:minmax(min-content,1fr) auto;gap:36px 0;padding-bottom:42px}
+.hero-content{grid-column:1;grid-row:1}
+.transmission{position:relative;right:auto;bottom:auto;grid-column:2;grid-row:1;align-self:end;justify-self:end}
+.grid-bottom{position:relative;inset:auto;grid-column:1/-1;grid-row:2;min-width:0}
+}
 </style>
 </head>
 <body>
